@@ -194,7 +194,7 @@ Tags: code-review, coderabbit, unit-tests
 
 AI code review skills. A single-pass GitLab merge request reviewer that posts inline comments and a summary (in CI) or displays them locally, a single-pass GitHub pull request reviewer that the repo's GitHub Action runs and posts, a risk-tiered review panel with one reviewer subagent per lens and skeptic subagents that verify each finding, and a security-only diff review with a false-positive filter per finding.
 
-v0.4.0 | Apache-2.0 | [opendatahub-io/code-review-skills](https://github.com/opendatahub-io/code-review-skills)
+v0.5.0 | Apache-2.0 | [opendatahub-io/code-review-skills](https://github.com/opendatahub-io/code-review-skills)
 
 Tags: code-review, gitlab, github, ci, merge-request, pull-request, security, subagents
 

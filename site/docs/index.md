@@ -210,7 +210,7 @@ hide:
 
     AI code review skills. A single-pass GitLab merge request reviewer that posts inline comments and a summary (in CI) o...
 
-    **4 skills** - Code Quality - v0.4.0
+    **4 skills** - Code Quality - v0.5.0
 
 -   **[spike-executor](plugins/spike-executor/index.md)**
 
