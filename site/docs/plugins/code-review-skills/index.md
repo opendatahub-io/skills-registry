@@ -24,7 +24,7 @@ falls back to a formatted terminal display.
 
 !!! info "Plugin Details"
 
-    - **Version**: 0.4.0
+    - **Version**: 0.5.0
     - **Author**: opendatahub-io
     - **License**: Apache-2.0
     - **Category**: [Code Quality](../../categories/code-quality.md)
